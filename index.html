@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OPERATION 1660 — It’s time for an upgrade.</title>
+  <meta name="description" content="Operation 1660: a carefully over-engineered, entirely sincere proposal to upgrade one very patient PC. A product launch for a very modest upgrade.">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="author" content="Operation 1660">
+
+  <!-- Open Graph / social.
+       After deploying, replace the relative image paths below with the full
+       URL of your site (e.g. https://yourname.github.io/operation-1660/assets/images/og-image.png)
+       so link previews work on every platform. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OPERATION 1660 — It’s time for an upgrade.">
+  <meta property="og:description" content="A rather overdue one. A carefully over-engineered, entirely sincere proposal to upgrade one very patient PC.">
+  <meta property="og:image" content="assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OPERATION 1660. It’s time for an upgrade. A rather overdue one.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OPERATION 1660 — It’s time for an upgrade.">
+  <meta name="twitter:description" content="A rather overdue one. A carefully over-engineered, entirely sincere proposal to upgrade one very patient PC.">
+  <meta name="twitter:image" content="assets/images/og-image.png">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Runs before first paint: flags JS, decides whether to show the intro,
+       and installs a failsafe so content can never stay hidden. -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!calm && !sessionStorage.getItem('op1660-intro')) d.classList.add('intro-on');
+      } catch (e) {}
+      setTimeout(function () {
+        if (d.classList.contains('intro-on')) d.classList.remove('intro-on');
+        d.classList.add('is-ready');
+        if (!window.__op1660) d.classList.add('reveal-fallback');
+      }, 6500);
+    })();
+  </script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ INTRO ============ -->
+  <div class="intro" id="intro">
+    <div class="intro-inner">
+      <p class="intro-eyebrow">Operation</p>
+      <p class="intro-title">1660</p>
+      <div class="intro-bar" aria-hidden="true"><span id="intro-bar"></span></div>
+      <div class="intro-meta">
+        <p id="intro-status" role="status">Initialising</p>
+        <p class="intro-count"><span id="intro-count">0</span>%</p>
+      </div>
+    </div>
+    <button class="intro-skip" id="intro-skip" type="button">Skip intro</button>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#hero" aria-label="Operation 1660, back to the top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">Operation <b>1660</b></span>
+    </a>
+
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <ol>
+        <li><a href="#current"><span>02</span>The Situation</a></li>
+        <li><a href="#proposal"><span>03</span>The Revolution</a></li>
+        <li><a href="#experience"><span>04</span>The Experience</a></li>
+        <li><a href="#why"><span>05</span>Why</a></li>
+        <li><a href="#proposition"><span>06</span>The Proposition</a></li>
+      </ol>
+    </nav>
+
+    <p class="meter" aria-hidden="true"><span id="meter-label">Operation progress</span> <b id="meter-val">0%</b></p>
+
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <i></i><i></i>
+    </button>
+    <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ 01 — OPENING ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-ghost" id="hero-ghost" aria-hidden="true">1660</div>
+
+      <div class="hero-body wrap">
+        <p class="eyebrow hero-eyebrow"><span class="dot" aria-hidden="true"></span>Operation 1660 &nbsp;/&nbsp; A proposal</p>
+
+        <h1 id="hero-title" class="hero-title">
+          <span class="line"><span>It’s time</span></span>
+          <span class="line"><span>for an upgrade.</span></span>
+        </h1>
+        <p class="hero-sub"><span class="line"><span>A rather <em>overdue</em> one.</span></span></p>
+
+        <div class="hero-foot">
+          <p class="hero-intro">
+            Introducing <strong>Operation 1660</strong>. One computer, one carefully argued case, and a website that took
+            considerably longer to build than the request strictly deserves.
+          </p>
+
+          <dl class="hero-meta">
+            <div><dt>Codename</dt><dd>1660</dd></div>
+            <div><dt>Classification</dt><dd>Overdue</dd></div>
+            <div><dt>Availability</dt><dd>Pending</dd></div>
+          </dl>
+
+          <a class="scroll-cue" href="#current" aria-label="Scroll to the current situation">
+            <span class="scroll-cue-label">Scroll</span>
+            <span class="scroll-cue-line" aria-hidden="true"><i></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 — THE CURRENT SITUATION ============ -->
+    <section class="section" id="current" aria-labelledby="current-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><span class="sec-no">02</span> The Current Situation</p>
+          <h2 id="current-title" class="sec-title">A machine<br>with a history.</h2>
+          <p class="sec-lede">Every great era deserves a proper record. What follows is the system that has carried one person’s ambitions through every game launch, every “not responding”, and every long pause in between &mdash; presented with the reverence it has earned.</p>
+        </header>
+
+        <!-- Scroll-driven lineup, mirrored: the veterans arrive from the opposite sides. -->
+        <div class="lineup lineup--old" id="lineup-old" data-lineup>
+          <div class="lineup-pin">
+            <p class="eyebrow lineup-label"><span class="dot" aria-hidden="true"></span>The veterans</p>
+            <div class="lineup-stage">
+              <figure class="lineup-item lineup-item--cpu" data-start="0.03" data-end="0.36">
+                <img src="assets/images/cpu-i3.webp" width="255" height="256" alt="Intel Core i3 processor" decoding="async">
+                <figcaption><span>01</span> Core i3&#8209;3220</figcaption>
+              </figure>
+              <figure class="lineup-item lineup-item--gpu" data-start="0.28" data-end="0.62">
+                <img src="assets/images/gpu-rx550.webp" width="1000" height="421" alt="AMD Radeon graphics card, low-profile with a single fan" decoding="async">
+                <figcaption><span>02</span> Radeon RX&nbsp;550 2GB</figcaption>
+              </figure>
+              <figure class="lineup-item lineup-item--ram" data-start="0.54" data-end="0.88">
+                <img src="assets/images/ram-ddr3.webp" width="474" height="241" alt="A DDR3 memory module" decoding="async">
+                <figcaption><span>03</span> 8&nbsp;GB DDR3</figcaption>
+              </figure>
+            </div>
+            <p class="lineup-foot" data-start="0.88" data-end="1">Three loyal servants. Still reporting for duty.</p>
+          </div>
+        </div>
+
+        <div class="exhibits">
+
+          <article class="exhibit reveal">
+            <div class="exhibit-no" aria-hidden="true">A</div>
+            <div class="exhibit-main">
+              <p class="kicker">Exhibit A &middot; The Processor</p>
+              <h3>Intel Core i3&#8209;3220</h3>
+              <p class="blurb">Introduced in 2012 and still clocking in every day, with the quiet dignity of a very reliable colleague nobody has thought to promote.</p>
+              <dl class="specs">
+                <div><dt>Cores</dt><dd>2</dd></div>
+                <div><dt>Threads</dt><dd>4</dd></div>
+                <div><dt>Base clock</dt><dd>3.3&nbsp;GHz</dd></div>
+                <div><dt>Introduced</dt><dd>2012</dd></div>
+              </dl>
+              <button class="more" type="button" data-disclosure aria-expanded="false" aria-controls="case-a">
+                <span class="more-label">Read the case file</span><span class="plus" aria-hidden="true"></span>
+              </button>
+              <div class="case" id="case-a"><div class="case-inner"><p>Task Manager has described it as “busy” on more occasions than either party is comfortable discussing. Never once has it complained. It has, however, started to sigh.</p></div></div>
+            </div>
+            <figure class="exhibit-fig exhibit-fig--small">
+              <img src="assets/images/cpu-i3.webp" width="255" height="256" alt="Intel Core i3 processor" loading="lazy" decoding="async">
+            </figure>
+          </article>
+
+          <article class="exhibit reveal">
+            <div class="exhibit-no" aria-hidden="true">B</div>
+            <div class="exhibit-main">
+              <p class="kicker">Exhibit B &middot; The Graphics</p>
+              <h3>AMD Radeon RX&nbsp;550 2GB</h3>
+              <p class="blurb">Two gigabytes of video memory, managed with monastic discipline. Every texture setting is a negotiation, and “Low” is always on the table.</p>
+              <dl class="specs">
+                <div><dt>Video memory</dt><dd>2&nbsp;GB</dd></div>
+                <div><dt>Architecture</dt><dd>Polaris</dd></div>
+                <div><dt>Introduced</dt><dd>2017</dd></div>
+              </dl>
+              <button class="more" type="button" data-disclosure aria-expanded="false" aria-controls="case-b">
+                <span class="more-label">Read the case file</span><span class="plus" aria-hidden="true"></span>
+              </button>
+              <div class="case" id="case-b"><div class="case-inner"><p>Capable of remarkable things, provided nobody asks for them all at once. Its finest work is done at settings other graphics cards would describe as “a cry for help”.</p></div></div>
+            </div>
+            <figure class="exhibit-fig">
+              <img src="assets/images/gpu-rx550.webp" width="1000" height="421" alt="AMD Radeon graphics card, low-profile with a single fan" loading="lazy" decoding="async">
+            </figure>
+          </article>
+
+          <article class="exhibit reveal">
+            <div class="exhibit-no" aria-hidden="true">C</div>
+            <div class="exhibit-main">
+              <p class="kicker">Exhibit C &middot; The Memory</p>
+              <h3>8&nbsp;GB DDR3</h3>
+              <p class="blurb">Eight gigabytes of memory. A browser tab and a game can coexist here, but only if neither makes eye contact.</p>
+              <dl class="specs">
+                <div><dt>Capacity</dt><dd>8&nbsp;GB</dd></div>
+                <div><dt>Type</dt><dd>DDR3</dd></div>
+              </dl>
+              <button class="more" type="button" data-disclosure aria-expanded="false" aria-controls="case-c">
+                <span class="more-label">Read the case file</span><span class="plus" aria-hidden="true"></span>
+              </button>
+              <div class="case" id="case-c"><div class="case-inner"><p>Holds the unofficial record for the number of times “let me just close Chrome first” has been said out loud before launching a game.</p></div></div>
+            </div>
+            <figure class="exhibit-fig">
+              <img src="assets/images/ram-ddr3.webp" width="474" height="241" alt="A DDR3 memory module" loading="lazy" decoding="async">
+            </figure>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 — THE PROPOSED REVOLUTION ============ -->
+    <section class="section section--tint" id="proposal" aria-labelledby="proposal-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><span class="sec-no">03</span> The Proposed Revolution</p>
+          <h2 id="proposal-title" class="sec-title">Introducing a significantly less embarrassing future.</h2>
+          <p class="sec-lede">Three components. No flagship pricing, no liquid cooling, no lighting package. Just a sensible machine that never has to apologise for itself.</p>
+        </header>
+
+        <!-- Scroll-driven lineup: the pin stays put while the photos slide in. -->
+        <div class="lineup" id="lineup" data-lineup>
+          <div class="lineup-pin">
+            <p class="eyebrow lineup-label"><span class="dot" aria-hidden="true"></span>The lineup</p>
+            <div class="lineup-stage">
+              <figure class="lineup-item lineup-item--gpu" data-start="0.03" data-end="0.36">
+                <img src="assets/images/gpu-1660super.webp" width="724" height="368" alt="NVIDIA GeForce GTX 1660 Super graphics card" decoding="async">
+                <figcaption><span>01</span> GeForce GTX 1660 Super</figcaption>
+              </figure>
+              <figure class="lineup-item lineup-item--cpu" data-start="0.28" data-end="0.62">
+                <img src="assets/images/cpu-i5.webp" width="900" height="825" alt="Intel Core i5 processor" decoding="async">
+                <figcaption><span>02</span> Core i5, 10th generation</figcaption>
+              </figure>
+              <figure class="lineup-item lineup-item--ram" data-start="0.54" data-end="0.88">
+                <img src="assets/images/ram-kit.webp" width="474" height="279" alt="A kit of two black memory modules" decoding="async">
+                <figcaption><span>03</span> 16 GB RAM</figcaption>
+              </figure>
+            </div>
+            <p class="lineup-foot" data-start="0.88" data-end="1">Three parts. One considerably better afternoon.</p>
+          </div>
+        </div>
+
+        <div class="products">
+
+          <article class="product product--gpu reveal" data-product data-view="new">
+            <div class="product-top">
+              <p class="kicker">Graphics</p>
+              <p class="tag">The headline act</p>
+            </div>
+            <h3>NVIDIA GeForce<br>GTX&nbsp;1660&nbsp;Super</h3>
+            <p class="lede">Six gigabytes of video memory. For the first time in years, textures will not need to queue.</p>
+            <div class="product-visual">
+              <img class="v-new" src="assets/images/gpu-1660super.webp" width="724" height="368" alt="NVIDIA GeForce GTX 1660 Super graphics card" loading="lazy" decoding="async">
+              <img class="v-old" src="assets/images/gpu-rx550.webp" width="1000" height="421" alt="" loading="lazy" decoding="async">
+            </div>
+            <ul class="chips">
+              <li>6&nbsp;GB GDDR6</li>
+              <li>1408 CUDA cores</li>
+              <li>Turing</li>
+            </ul>
+            <p class="compare-line" aria-live="polite"
+               data-new="The proposal: six gigabytes of GDDR6 and a newer architecture."
+               data-old="Today: two gigabytes of GDDR5-era optimism. Going from 2&nbsp;GB to 6&nbsp;GB is simply three times the room.">The proposal: six gigabytes of GDDR6 and a newer architecture.</p>
+            <button class="toggle" type="button" aria-pressed="false"><span>Compare with what I have</span></button>
+          </article>
+
+          <article class="product product--cpu reveal" data-delay="1" data-product data-view="new">
+            <div class="product-top">
+              <p class="kicker">Processor</p>
+              <p class="tag">10th generation</p>
+            </div>
+            <h3>Intel Core i5<br>10th Gen</h3>
+            <p class="lede">Tenth generation, exact model to be confirmed. Enthusiasm is already at maximum.</p>
+            <div class="product-visual">
+              <img class="v-new" src="assets/images/cpu-i5.webp" width="900" height="825" alt="Intel Core i5 processor" loading="lazy" decoding="async">
+              <img class="v-old" src="assets/images/cpu-i3.webp" width="255" height="256" alt="" loading="lazy" decoding="async">
+            </div>
+            <ul class="chips">
+              <li>10th-gen Core i5</li>
+              <li>6 cores · 12 threads</li>
+              <li>Exact model TBD</li>
+            </ul>
+            <p class="compare-line" aria-live="polite"
+               data-new="The proposal: a 10th-gen Core i5, with six cores and twelve threads."
+               data-old="Today: two cores, four threads. Six cores and twelve threads is three times the threads. Mathematics remains on our side.">The proposal: a 10th-gen Core i5, with six cores and twelve threads.</p>
+            <button class="toggle" type="button" aria-pressed="false"><span>Compare with what I have</span></button>
+          </article>
+
+          <article class="product product--ram reveal" data-delay="2" data-product data-view="new">
+            <div class="product-top">
+              <p class="kicker">Memory</p>
+              <p class="tag">Mathematically undeniable</p>
+            </div>
+            <h3>16&nbsp;GB RAM</h3>
+            <p class="lede">Twice the memory. Chrome and a game may finally be introduced.</p>
+            <div class="product-visual">
+              <img class="v-new" src="assets/images/ram-kit.webp" width="474" height="279" alt="A kit of two black memory modules" loading="lazy" decoding="async">
+              <img class="v-old" src="assets/images/ram-ddr3.webp" width="474" height="241" alt="" loading="lazy" decoding="async">
+            </div>
+            <ul class="chips">
+              <li>16&nbsp;GB</li>
+              <li>DDR4, as 10th gen requires</li>
+            </ul>
+            <p class="compare-line" aria-live="polite"
+               data-new="The proposal: sixteen gigabytes of memory."
+               data-old="Today: eight gigabytes. Doubling it is the one claim we can safely stand behind.">The proposal: sixteen gigabytes of memory.</p>
+            <button class="toggle" type="button" aria-pressed="false"><span>Compare with what I have</span></button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 — THE EXPERIENCE ============ -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><span class="sec-no">04</span> The Experience</p>
+          <h2 id="experience-title" class="sec-title">Same person.<br>Considerably less waiting.</h2>
+          <p class="sec-lede">No invented benchmarks. Only the honest numbers, plus a small amount of theatre. Choose a configuration.</p>
+        </header>
+
+        <div class="stage reveal" data-stage data-state="today">
+          <div class="seg" role="group" aria-label="Choose a configuration">
+            <span class="seg-thumb" aria-hidden="true"></span>
+            <button class="seg-btn is-active" type="button" data-state="today" aria-pressed="true">Today</button>
+            <button class="seg-btn" type="button" data-state="proposed" aria-pressed="false">Proposed</button>
+          </div>
+
+          <div class="stage-grid">
+            <div class="stage-copy" aria-live="polite">
+              <p class="state-label" id="state-label">Today</p>
+              <h3 class="state-title" id="state-title">Everything, eventually.</h3>
+              <p class="state-copy" id="state-copy">Loading screens have become a form of meditation. The graphics menu is a place visited briefly, wincing, before choosing “Low”.</p>
+            </div>
+
+            <div class="stage-data">
+              <div class="row row--bar" data-row data-today="2 GB" data-proposed="6 GB" data-today-w="0.3333" data-proposed-w="1">
+                <div class="row-head"><span>Video memory</span><b class="row-val">2 GB</b></div>
+                <div class="track"><i class="fill"></i></div>
+              </div>
+              <div class="row row--bar" data-row data-today="8 GB" data-proposed="16 GB" data-today-w="0.5" data-proposed-w="1">
+                <div class="row-head"><span>System memory</span><b class="row-val">8 GB</b></div>
+                <div class="track"><i class="fill"></i></div>
+              </div>
+              <div class="row row--text" data-row data-today="Polaris · 2017" data-proposed="Turing · 2019">
+                <div class="row-head"><span>Graphics architecture</span><b class="row-val">Polaris · 2017</b></div>
+              </div>
+              <div class="row row--text" data-row data-today="2 cores · 4 threads" data-proposed="6 cores · 12 threads">
+                <div class="row-head"><span>Processor</span><b class="row-val">2 cores · 4 threads</b></div>
+              </div>
+
+              <div class="motion" aria-hidden="true">
+                <div class="motion-track"><i class="puck"></i></div>
+                <p class="motion-note">Illustrative motion only. Not a benchmark. Not even close to one.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 — WHY THIS EXISTS ============ -->
+    <section class="section section--tint" id="why" aria-labelledby="why-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><span class="sec-no">05</span> Why This Exists</p>
+          <h2 id="why-title" class="sec-title">Because a polite message felt too easy.</h2>
+        </header>
+
+        <div class="why-grid">
+          <div class="why-copy reveal">
+            <!-- EDIT ME: this is the most personal section. Add your own real details
+                 (what you make, what you play, what this PC is holding you back from). -->
+            <p>There are shorter ways to ask for a computer. Most involve a single sentence, a hopeful tone, and very little dignity. If I was going to ask, I figured I should at least build something worth the attention.</p>
+            <p>So this is a launch page, a fictional keynote, and one genuine request buried underneath all of it. It took far longer than writing a message would have. That is rather the point.</p>
+            <p>I’m not asking for a flagship. No RGB, no water cooling, no spec sheet that requires a second monitor to read. Just a sensible machine that can run what I’m trying to run without first writing a will.</p>
+            <p class="signature" id="signature" hidden>&mdash; <span id="signature-name"></span></p>
+          </div>
+
+          <div class="faq reveal" data-delay="1">
+            <h3 class="faq-title">Questions nobody asked</h3>
+            <details>
+              <summary>Is this a donation page?</summary>
+              <p>No. There is no button that takes money, because that isn’t what this is. It’s a pitch with a punchline.</p>
+            </details>
+            <details>
+              <summary>Why a 1660 Super?</summary>
+              <p>It’s a sensible target rather than a flagship. It also made for an unreasonably good codename.</p>
+            </details>
+            <details>
+              <summary>Are the benchmarks real?</summary>
+              <p>There aren’t any. Inventing numbers felt like the wrong way to ask for hardware, so everything here is either a real spec or clearly labelled theatre.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 — THE FINAL PROPOSITION ============ -->
+    <section class="section section--dark" id="proposition" aria-labelledby="proposition-title">
+      <div class="wrap">
+        <p class="eyebrow reveal"><span class="sec-no">06</span> The Final Proposition</p>
+        <h2 id="proposition-title" class="close-title reveal">KayJay, this is probably the most unnecessarily elaborate PC request you’ll receive this year.</h2>
+
+        <div class="close-grid">
+          <div class="close-copy reveal" data-delay="1">
+            <p>I could have sent a message. It would have been shorter, quieter, and far easier to scroll past. Instead, here we are.</p>
+            <p>If this made you smile, it has done half its job. The other half is entirely up to you, and there’s no pressure either way. Thanks for the time. That part is sincere.</p>
+          </div>
+
+          <div class="close-cta reveal" data-delay="2">
+            <a class="cta" href="https://www.instagram.com/kayjayohpcs/" target="_blank" rel="noopener noreferrer">
+              <span class="cta-small">Say hello on Instagram</span>
+              <span class="cta-main">@kayjayohpcs <span class="arrow" aria-hidden="true">&#8599;</span></span>
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+            <a class="back" href="#hero"><span aria-hidden="true">&uarr;</span> Back to the beginning</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Operation 1660 &mdash; designed and built by hand in HTML, CSS and JavaScript. No frameworks were consulted.</p>
+      <p class="hint">Psst. Try typing <kbd>1660</kbd>.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
